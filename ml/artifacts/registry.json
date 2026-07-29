@@ -1,0 +1,123 @@
+{
+  "curve-fit-polynomial": {
+    "artifact": "curve-fit-polynomial.joblib",
+    "classes": null,
+    "description": "Degree-3 polynomial fitted to a cubic signal. Try x outside [-4, 4] to see extrapolation fail.",
+    "features": [
+      {
+        "default": 1.0,
+        "label": "x",
+        "max": 6,
+        "min": -6,
+        "name": "x",
+        "step": 0.1,
+        "type": "number"
+      }
+    ],
+    "metrics": {
+      "degree": 3.0,
+      "r2_test": 0.9640614583374766
+    },
+    "name": "curve-fit-polynomial",
+    "target": "y",
+    "task": "regression",
+    "trained_at": "2026-07-28T13:50:52+00:00"
+  },
+  "exam-score-linear": {
+    "artifact": "exam-score-linear.joblib",
+    "classes": null,
+    "description": "Predicts exam score from hours studied. The first model in the course, served over HTTP.",
+    "features": [
+      {
+        "default": 5.0,
+        "label": "Hours studied",
+        "max": 12,
+        "min": 0,
+        "name": "hours_studied",
+        "step": 0.5,
+        "type": "number"
+      }
+    ],
+    "metrics": {
+      "cv_r2_mean": 0.9318663388640959,
+      "mae_test": 4.1515233966780345,
+      "r2_test": 0.9446737953561052
+    },
+    "name": "exam-score-linear",
+    "target": "exam_score",
+    "task": "regression",
+    "trained_at": "2026-07-28T13:50:49+00:00"
+  },
+  "house-price-linear": {
+    "artifact": "house-price-linear.joblib",
+    "classes": null,
+    "description": "Predicts house price from size, rooms, age, garage and location.",
+    "features": [
+      {
+        "default": 1500,
+        "label": "Area (sq ft)",
+        "max": 4000,
+        "min": 400,
+        "name": "area_sqft",
+        "step": 50,
+        "type": "number"
+      },
+      {
+        "default": 3,
+        "label": "Bedrooms",
+        "max": 6,
+        "min": 1,
+        "name": "bedrooms",
+        "step": 1,
+        "type": "number"
+      },
+      {
+        "default": 2,
+        "label": "Bathrooms",
+        "max": 4,
+        "min": 1,
+        "name": "bathrooms",
+        "step": 1,
+        "type": "number"
+      },
+      {
+        "default": 10,
+        "label": "Age (years)",
+        "max": 60,
+        "min": 0,
+        "name": "age_years",
+        "step": 1,
+        "type": "number"
+      },
+      {
+        "default": 1,
+        "label": "Garage (0 or 1)",
+        "max": 1,
+        "min": 0,
+        "name": "has_garage",
+        "step": 1,
+        "type": "number"
+      },
+      {
+        "default": "suburb",
+        "label": "Location",
+        "name": "location",
+        "options": [
+          "rural",
+          "suburb",
+          "city"
+        ],
+        "type": "category"
+      }
+    ],
+    "metrics": {
+      "cv_r2_mean": 0.9355593522965515,
+      "mae_test": 18297.522159671524,
+      "r2_test": 0.9290100071084331
+    },
+    "name": "house-price-linear",
+    "target": "price",
+    "task": "regression",
+    "trained_at": "2026-07-28T13:50:51+00:00"
+  }
+}
